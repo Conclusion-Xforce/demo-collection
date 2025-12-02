@@ -1,0 +1,16 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: xforce.demo
+  description: This is a demo collection
+  tags:
+    - ansible
+    - collection
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: conclusion-xforce/demo-collection
+spec:
+  type: collection-project
+  lifecycle: production
+  owner: user:default/22542291
